@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-ice-cream"></i>
+      <span> 🏔️🧊 Sierra Nevada</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Sabores</a></li>
+      <li><a href="#">Especiales</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+    <a href="#" class="btn-suscribete">Pedir Domicilio</a>
+  </nav>
+
+  <main class="main-container">
+    
+    <!-- SECCIÓN HERO -->
+    <section class="hero-section">
+      <div class="hero-text">
+        <span class="tag-bienvenida">Helados artesanales de la cuna de las montañas</span>
+        <h1>Puros sabores, momentos inolvidables</h1>
+        <p>Recetas tradicionales elaboradas diariamente con frutas frescas de la región e ingredientes 100% naturales.</p>
+        <a href="#sabores" class="btn-destacado">Probar Sabor Destacado</a>
+      </div>
+      <div class="hero-banner">
+        <div class="hero-icon">
+          <i class="fa-solid fa-snowflake"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- BARRA DE CATEGORÍAS -->
+    <section class="categorias-bar">
+      <button class="cat-pill active"><i class="fa-solid fa-star"></i> Todos</button>
+      <button class="cat-pill"><i class="fa-solid fa-lemon"></i> Frutales</button>
+      <button class="cat-pill"><i class="fa-solid fa-cow"></i> Cremosos</button>
+      <button class="cat-pill"><i class="fa-solid fa-seedling"></i> Veganos</button>
+      <button class="cat-pill"><i class="fa-solid fa-cookie"></i> Especiales</button>
+    </section>
+
+    <!-- SECCIÓN ÚLTIMOS SABORES / CATÁLOGO -->
+    <section class="seccion-sabores" id="sabores">
+      <h2>Últimas Creaciones</h2>
+
+      <!-- PRODUCTOS -->
+      <div class="grid-sabores">
+        
+        <!-- Tarjeta 1 -->
+        <article class="tarjeta-sabor">
+          <div class="sabor-img-box color-1">
+            <i class="fa-solid fa-pepper-hot"></i>
+            🍧
+          </div>
+          <div class="sabor-contenido">
+            <span class="badge cat-frutal">Frutales</span>
+            <h3>Mora del Bosque & Arazá</h3>
+            <p>Refrescante helado a base de agua con moras silvestres recién cosechadas.</p>
+
+            <span class="autor">Por Chef Pastelero · 5 min de elaboración</span>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="tarjeta-sabor">
+          <div class="sabor-img-box color-2">
+            <i class="fa-solid fa-mug-hot"></i>
+            ☕
+          </div>
+          <div class="sabor-contenido">
+            <span class="badge cat-cremoso">Cremosos</span>
+            <h3>Café de la Sierra & Caramelo</h3>
+            <p>Intenso extracto de café arábigo fusionado con crema dulce de leche artesanal.</p>
+            <span class="autor">Por Barista Heladero · 10 min de elaboración</span>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3 -->
+        <article class="tarjeta-sabor">
+          <div class="sabor-img-box color-3">
+            <i class="fa-solid fa-sun"></i>
+            🍦
+          </div>
+          <div class="sabor-contenido">
+            <span class="badge cat-especial">Especiales</span>
+            <h3>Maracuyá Silvestre & Arequipe</h3>
+            <p>El balance perfecto entre el toque ácido de la maracuyá y la dulzura del arequipe.</p>
+            <span class="autor">Por Equipo Sierra · 8 min de elaboración</span>
+          </div>
+        </article>
+
+        <!-- Tarjeta 4 -->
+        <article class="tarjeta-sabor">
+          <div class="sabor-img-box color-4">
+            <i class="fa-solid fa-leaf"></i>
+            🥥
+          </div>
+          <div class="sabor-contenido">
+            <span class="badge cat-vegano">Veganos</span>
+            <h3>Menta Helada & Cacao 70%</h3>
+            <p>A base de leche de coco con chips de chocolate amargo artesanal.</p>
+            <span class="autor">Por Nutricionista · 6 min de elaboración</span>
+          </div>
+        </article>
+
+        <!-- Tarjeta 5 -->
+        <article class="tarjeta-sabor">
+          <div class="sabor-img-box color-5">
+            <i class="fa-solid fa-bowl-food"></i>
+            🍪
+          </div>
+          <div class="sabor-contenido">
+            <span class="badge cat-cremoso">Cremosos</span>
+            <h3>Vainilla de Papantla & Galleta</h3>
+            <p>Clásica receta suave infusionada con vainas de vainilla natural y trozos crocantes.</p>
+            <span class="autor">Por Chef Pastelero · 7 min de elaboración</span>
+          </div>
+        </article>
+
+        <!-- Tarjeta 6 -->
+        <article class="tarjeta-sabor">
+          <div class="sabor-img-box color-6">
+            <i class="fa-solid fa-droplet"></i>
+            🥶
+          </div>
+          <div class="sabor-contenido">
+            <span class="badge cat-especial">Especiales</span>
+            <h3>Nieves del Nevado (Coco y Limón)</h3>
+            <p>Sorbete ultra refrescante con ralladura fina de limón pajarito y coco tostado.</p>
+            <span class="autor">Por Maestro Heladero · 5 min de elaboración</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col-main">
+        <div class="logo">
+          <i class="fa-solid fa-ice-cream"></i>
+          <span>Sierra Nevada</span>
+        </div>
+        <p>Heladería artesanal dedicada a llevar los mejores sabores naturales a tu mesa.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="#">Frutales</a></li>
+          <li><a href="#">Cremosos</a></li>
+          <li><a href="#">Veganos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+</body>
+</html>

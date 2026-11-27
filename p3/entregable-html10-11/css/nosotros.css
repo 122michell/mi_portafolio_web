@@ -1,0 +1,27 @@
+.caja-nosotros {
+    background-color: var(--clr-card-bg);
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 50px 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 24px var(--clr-shadow);
+    border-top: 6px solid var(--clr-primary);
+    border-left: 1px solid var(--clr-card-border);
+    border-right: 1px solid var(--clr-card-border);
+    border-bottom: 1px solid var(--clr-card-border);
+    box-sizing: border-box;
+}
+
+.caja-nosotros h2 {
+    color: var(--clr-primary);
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.caja-nosotros p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--clr-text-main);
+}

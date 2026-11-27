@@ -1,0 +1,56 @@
+.caja-contacto {
+    background-color: var(--clr-card-bg);
+    max-width: 500px;
+    margin: 50px auto 70px auto;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px var(--clr-shadow);
+    border: 1px solid var(--clr-card-border);
+    box-sizing: border-box;
+}
+
+.caja-contacto h2 {
+    color: var(--clr-primary);
+    text-align: center;
+    margin-top: 0;
+    font-size: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+input, textarea {
+    padding: 14px;
+    border: 1px solid var(--clr-card-border);
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: var(--clr-bg-body);
+    color: var(--clr-text-main);
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--clr-primary);
+    outline: none;
+}
+
+button[type="submit"] {
+    background-color: var(--clr-primary);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--clr-primary-dark);
+}

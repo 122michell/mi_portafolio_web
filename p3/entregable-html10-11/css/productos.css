@@ -1,0 +1,50 @@
+.contenedor-productos {
+    max-width: 950px;
+    margin: 40px auto 60px auto;
+    text-align: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.contenedor-productos h2 {
+    color: var(--clr-primary);
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.grid-servicios {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-servicio {
+    background-color: var(--clr-card-bg);
+    padding: 35px 25px;
+    border-radius: 14px;
+    width: 260px;
+    box-shadow: 0 6px 16px var(--clr-shadow);
+    border: 1px solid var(--clr-card-border);
+    border-bottom: 5px solid var(--clr-secondary);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px var(--clr-shadow);
+}
+
+.tarjeta-servicio h3 {
+    color: var(--clr-primary);
+    margin-top: 0;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-servicio p {
+    color: var(--clr-text-muted);
+    font-size: 15px;
+    line-height: 1.5;
+}

@@ -1,0 +1,44 @@
+.tarjeta-hero {
+    background: var(--grad-hero);
+    color: rgb(239, 247, 241);
+    border-radius: 20px;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 80px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.tarjeta-hero img {
+    width: 45%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.contenido-hero {
+    flex: 1;
+}
+
+
+.contenido-hero h2 {
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+}
+
+.contenido-hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    opacity: 0.9;
+    max-width: 700px;
+    margin-left: 0;
+    margin-right: 0;
+}
